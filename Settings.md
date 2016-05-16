@@ -1,0 +1,67 @@
+```javascript
+{
+    // Messages displayed beneath the loading spinner
+    localization: {
+        initializing: '',
+        executing: '',
+        loading: '',
+        navigating: '',
+        syncing: '',
+        joining: 'Joining',
+        sending: 'Sending',
+        returnToParent: 'Return To Parent',
+        status: null
+    },
+    // Number of items to be fetched at a time via an objectdata request 
+    paging: {
+        table: 10,
+        files: 10,
+        select: 250
+    },
+    collaboration: {
+        // Uri of the realtime collaboration server
+        uri: 'https://realtime.manywho.com'
+    },
+    platform: {
+        // Uri of the ManyWho platform
+        uri: ''
+    },
+    navigation: {
+        // Pin the navigation bar to the top of the window to maintain visibility
+        isFixed: true,
+        // Render the navigation bar as a wizard
+        isWizard: false
+    },
+    files: {
+        downloadUriPropertyId: '6611067a-7c86-4696-8845-3cdc79c73289',
+        downloadUriPropertyName: 'Download Uri'
+    },
+    // Tinymce settings
+    richText: {
+        url: 'https://tinymce.cachefly.net/4.1/tinymce.min.js',
+        fontSize: '14px',
+        plugins: [
+            "advlist autolink link lists link image charmap print hr anchor spellchecker",
+            "searchreplace visualblocks fullscreen wordcount code insertdatetime",
+            "media table directionality emoticons contextmenu paste textcolor"
+        ],
+        toolbar: 'undo redo | styleselect | bold italic | alignleft aligncenter alignright alignjustify | bullist numlist outdent indent | link mwimage'
+    },
+    // Outcome display setting in tables - "icons" to display as icons only
+    outcomes: null,
+    shortcuts: {
+        // Execute the first outcome on the page when the Enter key is pressed
+        progressOnEnter: true
+    },
+    // Add the full-width class to the top level main container
+    isFullWidth: false,
+    // Allow containers with labels to toggle collapsed / expanded
+    collapsible: false,
+    // Display the history of the flow execution
+    history: false,
+    // CSS selector that will find the container to render the UI in
+    containerSelector: '#manywho',
+    // Perform a manywho.engine.sync on window.beforeunload
+    syncOnUnload: true
+}
+```
