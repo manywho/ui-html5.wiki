@@ -1,5 +1,3 @@
-# Component State, Local State and Remote State
-
 When working with custom components there are 3 types of state that you should be aware of:
 
 ## Component State

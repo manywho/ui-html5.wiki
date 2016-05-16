@@ -1,5 +1,3 @@
-# Embedding
-
 The HTML5 player supports being embedded onto existing pages without requiring the use of an iframe (embedding using an iframe is supported). 
 The HTML5 player's CSS is namespaced to the .mw-bs class so it will won't clash with any existing styles on your page. You can embed the 
 player onto your page by copying and pasting the following HTML:

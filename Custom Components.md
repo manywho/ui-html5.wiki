@@ -1,5 +1,3 @@
-# Custom Components
-
 A UI component consists of at least one [React](https://facebook.github.io/react/) component and potentially some optional CSS.
 
 ### Basic Container

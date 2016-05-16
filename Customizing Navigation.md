@@ -1,5 +1,3 @@
-# Customizing the Navigation Bar
-
 Additional [React](https://facebook.github.io/react/) components can be added to the navigation bar adding the components property to the navigation setting. 
 This property takes an array of React components that will be rendered after any other items that are configured to be displayed in the 
 navigation bar by your flow.

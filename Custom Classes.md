@@ -1,5 +1,3 @@
-# Adding custom classes to components & containers
-
 Components & containers rendered using the HTML5 player uses standard CSS for their styling. You can customize the look & feel of 
 components & containers by overriding their default styling using custom styles (either inline in a custom player or in a separate stylesheet).
 

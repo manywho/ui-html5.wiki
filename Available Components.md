@@ -1,5 +1,3 @@
-# Available Components
-
 | Name | Description | Notes | Attributes |
 | ---- | ----------- | ----- | ---------- |
 | Content | Richtext WYWIWYG editor | | |

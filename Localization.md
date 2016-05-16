@@ -1,5 +1,3 @@
-# Localization
-
 You can change the default strings used throughout the player by localization object to the settings when it initializes
 
 ```javascript

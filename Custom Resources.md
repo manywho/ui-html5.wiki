@@ -1,5 +1,3 @@
-# Custom Resources
-
 The ManyWho UI framework supports loading custom resources after the ManyWho framework has loaded. This mechanism must be used when loading
 resources that depend on the ManyWho framework e.g. custom components. 
 

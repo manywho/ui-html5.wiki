@@ -1,5 +1,3 @@
-# Theming
-
 The HTML5 player includes support for the various Bootswatch themes (available here: http://bootswatch.com/), where the Paper theme 
 is the default. You can change the theme at any time by running the following in the javascript console 
 ('yeti' can be replaced with any Bootswatch theme name):
