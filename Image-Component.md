@@ -1,0 +1,1 @@
+Displays an image referenced from the imageUri metadata property. The bootstrap `img-responsive` class will be added to the `<img>` element: https://getbootstrap.com/css/#images-responsive. The `alt` tag will be set to the `DeveloperName` of the image component
