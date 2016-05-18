@@ -4,6 +4,15 @@ HTML5 Player
 ============
 
 - [[Home]]
-- [[Available Components]]
+- [Components](Available Components)
+    * [Content](Content Component)
+    * [File Upload](File Upload Component)
+    * [Hidden](Hidden Component)
+    * [IFrame](IFrame Component)
+    * [Image](Image Component)
     * [Input](Input Component)
-- [[Cusomtization]]
+- [Containers](Available Containers)
+    * [Flip](Flip Container)
+    * [Group](Group Container)
+    * [Horizontal](Horizontal Container)
+- [[Customization]]
