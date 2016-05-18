@@ -5,5 +5,5 @@ HTML5 Player
 
 - [[Home]]
 - [[Available Components]]
-    * [[Input Component|Input]]
+    * [[Input|InputComponent]]
 - [[Cusomtization]]
