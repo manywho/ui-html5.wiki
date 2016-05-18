@@ -1,0 +1,1 @@
+Displays and embedded browser window. Web content is loaded from the imageUri metadata property.
