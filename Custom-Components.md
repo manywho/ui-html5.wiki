@@ -89,7 +89,22 @@ The default containers / components can be overridden by registering your custom
 This is only currently supported in custom players, the call to `manywho.component.register` will need to go at the top of the `initialize` 
 function in the player HTML.
 
+### Loading Custom Components Resources
+
+1. Upload your resources to a publicly available url (this url will need to support CORS).
+1. Create a custom player using the Player tool in the Admin area.
+1. Alter the `manywho` object by adding a "customResources" property as shown below.
+
+```javascript
+var manywho = {
+    cdnUrl: 'https://assets.manywho.com',
+    customResources: [
+        "https://mydomain.com/js/test.js"
+    ],
+    initialize: function () {
+        // Your usual initialize code here...
+    }
+}
 ```
-You will need to add your custom components js and css (if required) to a custom player for the component to be visible. 
-You can find more information on this here: Loading Custom Resources
-```
+
+Any custom resource file loaded using the customResources property will be included into the player after the manywho resources have finished loading. If you need your resources to load first then add them as script or link tags to the player directly.
