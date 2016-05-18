@@ -1,4 +1,4 @@
-[[[CompanyLogo.png|alt="Company Logo"|height=200px|width=200px]]](CompanyLogo.png)
+[[[ManyWho.png|alt="ManyWho"|height=200px|width=200px]]](ManyWho.png)
  
 HTML5 Player
 ============
