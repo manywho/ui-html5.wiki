@@ -1,0 +1,1 @@
+Does not display anything. This component is useful for when you need a value to exist on the page for validation or page conditions / operations.
