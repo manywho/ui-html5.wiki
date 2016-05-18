@@ -16,3 +16,10 @@ HTML5 Player
     * [Group](Group Container)
     * [Horizontal](Horizontal Container)
 - [[Customization]]
+    * [Components](Custom Components)
+    * [Classes](Custom Classes)
+    * [Resources](Custom Resources)
+    * [Themes](Custom Themes)
+- [[Localization]]
+- [[Settings]]
+- [[Embedding]]
