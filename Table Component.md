@@ -1,0 +1,45 @@
+Displays a list of complex objects as a table.
+
+## Outcomes
+
+Outcomes associated with a table will be displayed in an **Actions** column. Each outcome will only operate on the item that the table row
+is associated with e.g. an `Edit` outcome in a table will edit the row that the outcome is in.
+
+### Is Bulk Action
+
+If an outcome is defined as `Is Bulk Action` it will be displayed above the table and will operate on whatever item(s) are selected in the
+table.
+
+## Search
+
+A search box can be made visible by checking the `Searchable` option in the table component editor. If the table is populated from a list
+the search will act upon every visible column, if the table gets its items from a service the search will be handled by the service.
+
+## Pagination
+
+By default pagination is disabled for tables populated by a list. You can enable it by setting the `pagination` attribute to `true`.
+
+You can adjust the amount of items that are displayed per page (default is 10) by changing the `paging.table` setting. See Settings for 
+more information.
+
+## Attributes
+
+```json
+"attributes": {
+  "borderless": false,
+  "striped": false,
+  "radio": false,
+  "outcomes": "icons",
+  "classes": ".myclass1 .myclass2",
+  "pagination": false
+}
+```
+
+Key | Value | Description
+--- | ----- | -----------
+borderless | true or false | Removes all vertical borders, removes `table-bordered` class
+striped | true or false | Adds a background color to every other row, adds the `table-striped` class
+radio | true or false | Adds an extra column at the beginning of the table with a radio button input for each row. Multi-select tables will display checkboxes.
+outcomes | icons | Changes all non bulk action outcomes to icons
+classes | strings | Custom class names that will be added to the `table-container` element
+pagination | true or false | Enable pagination if the table is bound to a list of items

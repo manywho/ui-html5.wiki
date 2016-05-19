@@ -1,0 +1,1 @@
+Accept multiline text input from the user. Width & Height will be set to the `rows` and `cols` HTML attributes respectively.
