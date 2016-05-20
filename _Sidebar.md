@@ -14,6 +14,7 @@ HTML5 Player
     * [List](List Component)
     * [Presentation](Presentation Component)
     * [Radio](Radio Component)
+    * [Select](Select Component)
     * [Table](Table Component)
     * [Textarea](Textarea Component)
 - [Containers](Available Containers)
@@ -23,8 +24,10 @@ HTML5 Player
     * [Inline](Inline Container)
     * [Vertical](Vertical Container)
 - [[Customization]]
-    * [Components](Custom Components)
     * [Classes](Custom Classes)
+    * [Components](Custom Components)
+        * [Managing State](Component State)
+    * [Navigation](Customizing Navigation)
     * [Resources](Custom Resources)
     * [Themes](Custom Themes)
 - [[Localization]]

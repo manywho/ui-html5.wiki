@@ -19,8 +19,8 @@ the search will act upon every visible column, if the table gets its items from 
 
 By default pagination is disabled for tables populated by a list. You can enable it by setting the `pagination` attribute to `true`.
 
-You can adjust the amount of items that are displayed per page (default is 10) by changing the `paging.table` setting. See Settings for 
-more information.
+You can adjust the amount of items that are displayed per page (default is 10) by changing the `paging.table` setting. See [Settings](Settings] 
+for more information.
 
 ## Attributes
 
