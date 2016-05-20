@@ -23,7 +23,7 @@ HTML5 Player
 * [Table](Table Component)
 * [Textarea](Textarea Component)
 
-###Containers]
+###Containers
 
 * [Flip](Flip Container)
 * [Group](Group Container)
