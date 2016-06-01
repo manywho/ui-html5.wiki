@@ -1,3 +1,5 @@
+The HTML5 player supports various settings that can be specified when the player initializes. You can customize any of the settings by passing them into `manywho.settings.initialize({})` in a custom player. Below is a list of all the supported settings and their default values.
+
 ```javascript
 {
     // Messages displayed beneath the loading spinner
