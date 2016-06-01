@@ -62,6 +62,8 @@
     // CSS selector that will find the container to render the UI in
     containerSelector: '#manywho',
     // Perform a manywho.engine.sync on window.beforeunload
-    syncOnUnload: true
+    syncOnUnload: true,
+    // General error message displayed if the Engine throws a general error (like timeout)
+    errorMessage: "Whoops, something went wrong inside ManyWho - if this keeps happening, contact us at support@manywho.com"
 }
 ```
