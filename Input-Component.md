@@ -17,3 +17,5 @@ dateTimeFormat  | {the format} | By default the date picker (only enabled with D
 ### Examples
 
 Flow: https://flow.manywho.com/c5a50df2-f24b-4342-9fbd-1c91747ac0cf/play/default/?flow-id=f5a1f08f-472b-4172-8d96-7e04a709e802
+
+Package: [Download](https://s3.amazonaws.com/mw-documentation/flow-examples/input.json)
