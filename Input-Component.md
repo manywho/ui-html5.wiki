@@ -13,3 +13,7 @@ Key | Value | Description
 --- | ----- | -----------
 dateTimeLocale | {the local} | By default, the input field for DateTime Content Types, displayes using "en-us". Other locales are supported. For more information, please refer to the documentation here: [https://github.com/moment/moment/tree/develop/locale](https://github.com/moment/moment/tree/develop/locale)
 dateTimeFormat  | {the format} | By default the date picker (only enabled with DateTime Content Types) does not display the time or allow users to specify a time, when selecting a date the time component will default to "now". More information on accepted dateTimeFormat strings can be found here: [http://momentjs.com/docs/#/displaying/format](http://momentjs.com/docs/#/displaying/format)
+
+### Examples
+
+Flow: https://flow.manywho.com/c5a50df2-f24b-4342-9fbd-1c91747ac0cf/play/default/?flow-id=f5a1f08f-472b-4172-8d96-7e04a709e802
