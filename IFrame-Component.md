@@ -8,13 +8,13 @@ The iframe component can be used to embed Youtube & Vimeo videos into your Page.
 
 * Select the video that you want to embed from `https://youtube.com`
 * Click the `Embed` option
-* Copy the `src` attribute and paste into the `imageUri` field in the iframe component editor e.g. `https://www.youtube.com/embed/Bv7U6Shpcew`
+* Copy the `src` attribute and paste into the `URL` field in the iframe component editor e.g. `https://www.youtube.com/embed/Bv7U6Shpcew`
 
 #### Vimeo
 
 * Select the video that you want to embed from `https://vimeo.com`
 * Click the `Share` button
-* Copy the `src` attribute from the **Embed** box and paste into the `imageUri` field in the iframe component editor e.g. `https://player.vimeo.com/video/126706809`
+* Copy the `src` attribute from the **Embed** box and paste into the `URL` field in the iframe component editor e.g. `https://player.vimeo.com/video/126706809`
 
 ### Examples
 
