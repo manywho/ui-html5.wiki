@@ -20,7 +20,7 @@ the search will act upon every visible column, if the table gets its items from 
 By default pagination is disabled for tables populated by a list. You can enable it by setting the `pagination` attribute to `true`.
 
 You can adjust the amount of items that are displayed per page (default is 10) by changing the `paging.table` setting. See [Settings](Settings] 
-for more information.
+for more information. Alternatively you can adjust the page size for a specific table by adding the `paginationSize` attribute.
 
 ## Attributes
 
@@ -31,7 +31,8 @@ for more information.
   "radio": false,
   "outcomes": "icons",
   "classes": ".myclass1 .myclass2",
-  "pagination": false
+  "pagination": false,
+  "paginationSize": 10
 }
 ```
 
@@ -43,3 +44,4 @@ radio | true or false | Adds an extra column at the beginning of the table with 
 outcomes | icons | Changes all non bulk action outcomes to icons
 classes | strings | Custom class names that will be added to the `table-container` element
 pagination | true or false | Enable pagination if the table is bound to a list of items
+paginationSize | number | Set the number of items displayed on each "page" of this table. Set to zero to display all items (if supported by the Service the table is loading data from)
