@@ -28,3 +28,9 @@ To provide image upload support for your running user(s), the file will be uploa
 **Salesforce Service**
 
 In case you are using the Salesforce Service to host the files, the resourcePath property must contain the following string: "ParentRecordId:{id of the record the file will be attached to}" E.g.: "ParentRecordId:{![Case].[Case Id]}"
+
+### Examples
+
+Flow: [https://flow.manywho.com/c5a50df2-f24b-4342-9fbd-1c91747ac0cf/play/default/?flow-id=c0e813bf-34e7-4678-8b80-ef69a6e808d2](https://flow.manywho.com/c5a50df2-f24b-4342-9fbd-1c91747ac0cf/play/default/?flow-id=c0e813bf-34e7-4678-8b80-ef69a6e808d2)
+
+Package: [Download](https://s3.amazonaws.com/mw-documentation/flow-examples/content.json)
