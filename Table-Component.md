@@ -41,7 +41,12 @@ Key | Value | Description
 borderless | true or false | Removes all vertical borders, removes `table-bordered` class
 striped | true or false | Adds a background color to every other row, adds the `table-striped` class
 radio | true or false | Adds an extra column at the beginning of the table with a radio button input for each row. Multi-select tables will display checkboxes.
-outcomes | icons | Changes all non bulk action outcomes to icons
 classes | strings | Custom class names that will be added to the `table-container` element
 pagination | true or false | Enable pagination if the table is bound to a list of items
 paginationSize | number | Set the number of items displayed on each "page" of this table. Set to zero to display all items (if supported by the Service the table is loading data from)
+
+### Examples
+
+Flow: [https://flow.manywho.com/c5a50df2-f24b-4342-9fbd-1c91747ac0cf/play/default/?flow-id=40fc7826-b245-4a47-a267-368024cbc881](https://flow.manywho.com/c5a50df2-f24b-4342-9fbd-1c91747ac0cf/play/default/?flow-id=40fc7826-b245-4a47-a267-368024cbc881)
+
+Package: [Download](https://s3.amazonaws.com/mw-documentation/flow-examples/table.json)
