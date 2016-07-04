@@ -17,6 +17,7 @@ HTML5 Player
 * [Image](Image Component)
 * [Input](Input Component)
 * [List](List Component)
+* [Outcome](Outcome Component)
 * [Presentation](Presentation Component)
 * [Radio](Radio Component)
 * [Select](Select Component)
