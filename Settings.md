@@ -18,7 +18,8 @@ The HTML5 player supports various settings that can be specified when the player
     paging: {
         table: 10,
         files: 10,
-        select: 250
+        select: 250,
+        tiles: 20
     },
     collaboration: {
         // Uri of the realtime collaboration server
