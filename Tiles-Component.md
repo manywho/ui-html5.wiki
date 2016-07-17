@@ -44,3 +44,7 @@ Key | Value | Description
 classes | strings | Custom class names that will be added to the `mw-tiles` element
 pagination | true or false | Enable pagination if the table is bound to a list of items
 paginationSize | number | Set the number of items displayed on each "page" of this table. Set to zero to display all items (if supported by the Service the table is loading data from)
+
+### Examples
+
+Flow: https://flow.manywho.com/c5a50df2-f24b-4342-9fbd-1c91747ac0cf/play/default/?flow-id=452c712b-4fa9-40d7-accf-6b349b771653
