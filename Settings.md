@@ -60,6 +60,23 @@ The HTML5 player supports various settings that can be specified when the player
     isFullWidth: false,
     // Allow containers with labels to toggle collapsed / expanded
     collapsible: false,
+    // More complex setup for collapsible containers
+    collapsible: {
+        // Default settings apply to every container
+        default: {
+            enabled: false,
+            // Initially display the container collapsed
+            collapsed: false,
+            // Name of the group the container belongs too, containers in the same group share collapse / expanded state
+            group: null
+        },
+        // Override the default settings for each container type by adding a new object named after the container type
+        vertical_flow: {
+            enabled: false,
+            collapsed: true,
+            group: null
+        }
+    }
     // Display the history of the flow execution
     history: false,
     // CSS selector that will find the container to render the UI in
