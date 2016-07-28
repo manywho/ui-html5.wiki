@@ -6,39 +6,20 @@ A UI component consists of at least one [React](https://facebook.github.io/react
 var myContainer = React.createClass({
  
     render: function () {
- 
-        // Get the basic info about this container e.g. id, name, etc
-        var model = manywho.model.getContainer(this.props.id, this.props.flowKey);
-        
-        // Get the classes that should be applied to this container e.g. mw-container-name
-        var classes = manywho.styling.getClasses(this.props.parentId, this.props.id, 'container_name', this.props.flowKey);
-        
-        // Get any outcomes that have been bound to this container
-        var outcomes = manywho.model.getOutcomes(this.props.id, this.props.flowKey);
-        
+
         // Get any child containers & components that need to be displayed in this container
         var children = manywho.model.getChildren(this.props.id, this.props.flowKey);
- 
-        // Get the React components for each child model item of this container
-        var components = manywho.component.getChildComponents(children, this.props.id, this.props.flowKey)  
- 
-        // Get the React components for each outcome
-        var outcomeComponents = outcomes && outcomes.map(function (outcome) {
-            return React.createElement(manywho.component.getByName('outcome'), { id: outcome.id, flowKey: this.props.flowKey });
-        }, this);
- 
-        return React.DOM.div({ className: classes.join(' '), id: this.props.id }, [
-            React.DOM.p(null, 'My Container!'),
-            components,
-            outcomeComponents
-        ]);
+  
+        // The UI framework will handle displaying the label, outcomes & the collapse / expand toggle button, custom containers only need to be concerned about
+        // rendering their children. this.props.children will be populated when being rendered at design time in the page layout editor
+        return React.DOM.div({ className: "clearfix" }, (this.props.children || manywho.component.getChildComponents(children, this.props.id, this.props.flowKey)) });
  
     }
  
 });
 
 // (Required) Register this container with the framework so it can be found later in the rendering cycle
-manywho.component.register('container_name', myContainer);
+manywho.component.registerContainer('container_name', myContainer);
  
 // (Optional) Register this container in the styling framework so that child items can have classes applied based on the parent container
 manywho.styling.registerContainer('container_name', function (item, container) {      
