@@ -50,8 +50,12 @@ The HTML5 player supports various settings that can be specified when the player
         ],
         toolbar: 'undo redo | styleselect | bold italic | alignleft aligncenter alignright alignjustify | bullist numlist outdent indent | link mwimage'
     },
-    // Outcome display setting in tables - "icons" to display as icons only
-    outcomes: null,
+    outcomes: {
+        // Change how outcomes are rendered: icon, iconandtext, iconnobackground
+        display: null,
+        // Fix outcomes to the bottom of screen
+        isFixed: false,
+    },
     shortcuts: {
         // Execute the first outcome on the page when the Enter key is pressed
         progressOnEnter: true
