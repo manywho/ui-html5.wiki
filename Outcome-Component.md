@@ -45,6 +45,8 @@ Remove | remove
   "icon": "heart",
   "size": "sm",
   "display": "iconandtext",
+  "uri": "https://manywho.com",
+  "uriTypeElementPropertyId": null
 }
 ```
 
@@ -54,3 +56,5 @@ type | string | The bootstrap button class type suffix e.g. default, primary, su
 icon | string | The bootstrap icon name without the `glyphicon-` prefix
 size | string | The bootstrap button size class suffix e.g. lg, sm, xs
 display | string | Customize the display type of the button: icon, iconandtext, iconnobackground
+uri | string | Uri the outcome should open in a new browser window / tab when clicked
+uriTypeElementPropertyId | string (guid) | Id of the property on the Type that contains the uri that should be opened in a new browser window / tab. Only supported outcomes bound to multiple items (e.g. tables)
