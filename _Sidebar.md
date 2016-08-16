@@ -24,6 +24,7 @@ HTML5 Player
 * [Table](Table Component)
 * [Textarea](Textarea Component)
 * [Tiles](Tiles Component)
+* [Toggle](Toggle Component)
 
 ###Containers
 

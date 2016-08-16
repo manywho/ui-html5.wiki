@@ -3,8 +3,8 @@ the `mw-tiles-item-container` class.
 
 ## Content
 
-By default each tile can display 2 columns worth of information. The first defined column will be displayed as the heading of the tile, the
-second defined column is displayed as a paragraph in the "body" of each tile.
+The first defined column will be displayed as the heading of the tile, the second defined column is displayed as a paragraph in the "body" 
+of each tile. Every other column will be displayed at the bottom of the tile using a "**Label**: Content" format.
 
 ## Outcomes
 
@@ -48,3 +48,5 @@ paginationSize | number | Set the number of items displayed on each "page" of th
 ### Examples
 
 Flow: https://flow.manywho.com/c5a50df2-f24b-4342-9fbd-1c91747ac0cf/play/default/?flow-id=452c712b-4fa9-40d7-accf-6b349b771653
+
+Package: [Download](https://s3.amazonaws.com/mw-documentation/flow-examples/tiles.json)
