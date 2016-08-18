@@ -88,6 +88,12 @@ The HTML5 player supports various settings that can be specified when the player
     // Perform a manywho.engine.sync on window.beforeunload
     syncOnUnload: true,
     // General error message displayed if the Engine throws a general error (like timeout)
-    errorMessage: "Whoops, something went wrong inside ManyWho - if this keeps happening, contact us at support@manywho.com"
+    errorMessage: "Whoops, something went wrong inside ManyWho - if this keeps happening, contact us at support@manywho.com",
+    toggle: {
+        // Add a border radius to toggle buttons
+        shape: "round",
+        // Set the default background color: null, "success", "info", "warning", "danger"
+        background: null
+    }
 }
 ```
