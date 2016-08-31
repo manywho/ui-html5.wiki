@@ -1,4 +1,4 @@
-Displays a combobox that allows a user to select one or more items. This component wraps the excellent [react-select](https://github.com/JedWatson/react-select).
+Displays a combobox that allows a user to select one or more items. This component wraps the excellent [react-selectize](https://github.com/furqanZafar/react-selectize).
 
 If the Select's items are fetched from a service (via an ObjectDataRequest) a refresh button is appended to the right of the combobox
 that will fire the ObjectDataRequest again when clicked.
