@@ -4,6 +4,7 @@ HTML5 Player
 ============
 
 - [[Home]]
+- [[Architecture]]
 - [[Localization]]
 - [[Settings]]
 - [[Embedding]]

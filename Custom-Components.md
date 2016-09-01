@@ -64,6 +64,13 @@ var myComponent = React.createClass({
 manywho.component.register('component_name', myComponent, ['input']);
 ```
 
+### Component that displays multiple items
+
+If you need to create a component to display multiple items of the same type e.g. table, list, radio, etc Then you should create an items component.
+The UI framework includes a higher order component that handles selection, pagination & searching that you can register a custom component into.
+
+Take a look at the [Table](https://github.com/manywho/ManyWho_HTML5_Players2/wiki/Table%20Component) component as an example, or the [Select](https://github.com/manywho/ManyWho_HTML5_Players2/wiki/Select%20Component) component for a more advanced example.
+
 ### Overriding a default component
 
 The default containers / components can be overridden by registering your custom component with the same name as the default component. 
