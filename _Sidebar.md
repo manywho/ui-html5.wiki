@@ -8,7 +8,7 @@ HTML5 Player
 - [[Localization]]
 - [[Settings]]
 - [[Embedding]]
-- [Client side Validation](Validation)
+- [Client Side Validation](Client Side Validation)
 
 ### Components
 
