@@ -32,6 +32,6 @@ collapseGroup | string | Name of the group this container belongs too, all conta
 
 ### Examples
 
-Flow: https://flow.manywho.com/c5a50df2-f24b-4342-9fbd-1c91747ac0cf/play/default/?flow-id=8fcab5aa-9466-480f-94cd-f2a651eef767
+Flow: https://flow.manywho.com/c5a50df2-f24b-4342-9fbd-1c91747ac0cf/play/default/?flow-id=6fceb0bc-1bff-4860-8b18-2ed345df7fab
 
-Package: [Download](https://s3.amazonaws.com/mw-documentation/flow-examples/vertical.json)
+Package: [Download](https://s3.amazonaws.com/mw-documentation/flow-examples/charts.json)

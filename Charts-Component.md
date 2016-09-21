@@ -47,6 +47,6 @@ classes | strings | Custom class names that will be added to the `mw-chart-*` el
 
 ### Examples
 
-Flow: [https://flow.manywho.com/c5a50df2-f24b-4342-9fbd-1c91747ac0cf/play/default/?flow-id=40fc7826-b245-4a47-a267-368024cbc881](https://flow.manywho.com/c5a50df2-f24b-4342-9fbd-1c91747ac0cf/play/default/?flow-id=40fc7826-b245-4a47-a267-368024cbc881)
+Flow: [https://flow.manywho.com/c5a50df2-f24b-4342-9fbd-1c91747ac0cf/play/default/?flow-id=60efda57-1802-4a11-941c-5e1692dc0d59)
 
-Package: [Download](https://s3.amazonaws.com/mw-documentation/flow-examples/table.json)
+Package: [Download](https://s3.amazonaws.com/mw-documentation/flow-examples/chart.json)
