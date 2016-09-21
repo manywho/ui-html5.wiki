@@ -1,16 +1,16 @@
-The UI framework supports validating components before sending the metadata to ManyWho for more complex validation. This can before useful 
-for reducing latency on mobile devices or constrained bandwidth clients, or if you want to implement custom validation e.g. an input 
+The UI framework supports validating components before sending the metadata to ManyWho for more complex validation. This can be useful 
+for reducing latency on mobile devices, constrained bandwidth clients, or if you want to implement custom validation e.g. an input 
 that accepts a certain format.
 
-Clientside validation is disabled by default, you can enable it by changing the `validation.isEnabled` [Setting](Settings) to true.
+Client side validation is disabled by default, you can enable it by changing the `validation.isEnabled` [Setting](Settings) to true.
 
 ### Outcomes
 
-Clientside validation will only be performed by the Flow is progressed forward via an Outcome that has been configured as a "Save Changed Values".
+Client side validation will only be performed by the Flow is progressed forward via an Outcome that has been configured as a "Save Changed Values".
 
 ### Default Validation Rules
 
-Currently the clientside validation rules will only check if required components have a selected value, for a component to be considered
+Currently the client side validation rules will only check if required components have a selected value, for a component to be considered
 invalid it will need to satisfy the following rules:
 
 * `isRequired` is set to `true`
