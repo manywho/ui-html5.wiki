@@ -8,9 +8,11 @@ HTML5 Player
 - [[Localization]]
 - [[Settings]]
 - [[Embedding]]
+- [Clientside Validation](Validation)
 
 ### Components
 
+* [Charts](Charts Component)
 * [Content](Content Component)
 * [File Upload](File Upload Component)
 * [Hidden](Hidden Component)
@@ -29,6 +31,7 @@ HTML5 Player
 
 ###Containers
 
+* [Charts](Charts Container)
 * [Flip](Flip Container)
 * [Group](Group Container)
 * [Horizontal](Horizontal Container)
