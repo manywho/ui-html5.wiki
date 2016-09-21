@@ -94,6 +94,22 @@ The HTML5 player supports various settings that can be specified when the player
         shape: "round",
         // Set the default background color: null, "success", "info", "warning", "danger"
         background: null
+    },
+    charts: {
+        // Default background colors
+        backgroundColors: ['#42a5f5', '#66bb6a', '#ef5350', '#ab47bc', '#ffa726', '#78909c', '#5c6bc0'],
+        // Default border colors
+        borderColors: ['#42a5f5', '#66bb6a', '#ef5350', '#ab47bc', '#ffa726', '#78909c', '#5c6bc0'],
+        // Global default options for every chart type
+        options: {},
+        polarArea: {
+            // Override the default background colors for the Polar chart type to be semi-transparent
+            backgroundColors: ['rgba(66, 165, 245, 0.4)', 'rgba(102, 187, 106, 0.4)', 'rgba(239, 83, 80, 0.4)', 'rgba(171, 71, 188, 0.4)', 'rgba(255, 167, 38, 0.4)', 'rgba(120, 144, 156, 0.4)', 'rgba(92, 107, 192, 0.4)']
+        }
+    },
+    validation: {
+        // Enable / disable clientside validation
+        isEnabled: false
     }
 }
 ```
