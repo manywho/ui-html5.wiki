@@ -108,7 +108,7 @@ player onto your page by copying and pasting the following HTML:
 
 <script>
     var manywho = {
-        cdnUrl: '{{cdnurl}}',
+        cdnUrl: 'https://assets.manywho.com',
         initialize: function () {
 
             var queryParameters = manywho.utils.parseQueryString(window.location.search.substring(1));
