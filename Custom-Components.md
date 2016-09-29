@@ -43,7 +43,7 @@ interface IMyComponentProps extends IComponentProps {
 interface IComponentState {
 }
 
-class Toggle extends React.Component<IMyComponentProps, IComponentState> {
+class MyComponent extends React.Component<IMyComponentProps, IComponentState> {
 
     constructor(props: IMyComponentProps){
         super(props);
@@ -116,7 +116,7 @@ class Toggle extends React.Component<IMyComponentProps, IComponentState> {
 
 // (Required) Register this component with the framework so it can be found later in the rendering cycle. This component has been
 // registered with an alias of 'input', this component will be used when a component with the name of 'input' is requested
-manywho.component.register('component_name', myComponent, ['input']);
+manywho.component.register('component_name', MyComponent, ['input']);
 ```
 
 ### Component that displays multiple items
