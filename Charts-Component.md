@@ -37,7 +37,7 @@ Displaying multiple datasets on the same chart is supported by using the [Chart 
 
 ```json
 "attributes": {
-  "classes": ".myclass1 .myclass2",
+  "classes": "myclass1 myclass2",
 }
 ```
 

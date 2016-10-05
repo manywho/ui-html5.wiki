@@ -21,6 +21,7 @@ HTML5 Player
 * [Input](Input Component)
 * [List](List Component)
 * [Outcome](Outcome Component)
+* [Outcomes](Outcomes Component)
 * [Presentation](Presentation Component)
 * [Radio](Radio Component)
 * [Select](Select Component)

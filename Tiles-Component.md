@@ -33,7 +33,7 @@ for more information. Alternatively you can adjust the page size for a specific 
 
 ```json
 "attributes": {
-  "classes": ".myclass1 .myclass2",
+  "classes": "myclass1 myclass2",
   "pagination": false,
   "paginationSize": 10
 }
