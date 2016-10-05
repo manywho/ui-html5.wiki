@@ -86,7 +86,7 @@ class MyComponent extends React.Component<IMyComponentProps, IComponentState> {
             className += ' has-error';
 
         // Hide the component if isVisible is false
-        if (!model.isVisible)
+        if (model.isVisible === false)
             className += ' hidden';
 
         // Setup the props for the <input> we will be rendering
