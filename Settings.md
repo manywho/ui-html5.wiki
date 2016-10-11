@@ -110,6 +110,10 @@ The HTML5 player supports various settings that can be specified when the player
     validation: {
         // Enable / disable client side validation
         isEnabled: false
+    },
+    location: {
+        // Enable / disable location tracking
+        isTrackingEnabled: false
     }
 }
 ```
