@@ -108,7 +108,7 @@ player onto your page by copying and pasting the following HTML:
 
 <script>
     var manywho = {
-        cdnUrl: '{{cdnurl}}',
+        cdnUrl: 'https://assets.manywho.com',
         initialize: function () {
 
             var queryParameters = manywho.utils.parseQueryString(window.location.search.substring(1));
@@ -116,7 +116,10 @@ player onto your page by copying and pasting the following HTML:
             manywho.settings.initialize({
                 adminTenantId: 'da497693-4d02-45db-bc08-8ea16d2ccbdf',
                 playerUrl: [ location.protocol, '//', location.host, location.pathname ].join(''),
-                joinUrl: [ location.protocol, '//', location.host, location.pathname ].join('')
+                joinUrl: [ location.protocol, '//', location.host, location.pathname ].join(''),
+                platform: {
+                    uri: 'https://flow.manywho.com'
+                }
             });
 
             var options = {
