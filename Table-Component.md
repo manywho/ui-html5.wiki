@@ -30,7 +30,7 @@ for more information. Alternatively you can adjust the page size for a specific 
   "striped": false,
   "radio": false,
   "outcomes": "icons",
-  "classes": ".myclass1 .myclass2",
+  "classes": "myclass1 myclass2",
   "pagination": false,
   "paginationSize": 10
 }
