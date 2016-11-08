@@ -32,7 +32,9 @@ for more information. Alternatively you can adjust the page size for a specific 
   "outcomes": "icons",
   "classes": "myclass1 myclass2",
   "pagination": false,
-  "paginationSize": 10
+  "paginationSize": 10,
+  "onlyDisplaySearchResults": false,
+  "isExecuteRequestOnRenderDisabled": false
 }
 ```
 
@@ -44,6 +46,8 @@ radio | true or false | Adds an extra column at the beginning of the table with 
 classes | strings | Custom class names that will be added to the `table-container` element
 pagination | true or false | Enable pagination if the table is bound to a list of items
 paginationSize | number | Set the number of items displayed on each "page" of this table. Set to zero to display all items (if supported by the Service the table is loading data from)
+onlyDisplaySearchResults | true or false | If true then initially don't display any results until the user has performed a search#
+isExecuteRequestOnRenderDisabled | true or false | If true then don't execute the object data request when the table is first displayed
 
 ### Examples
 
