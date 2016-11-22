@@ -114,6 +114,16 @@ The HTML5 player supports various settings that can be specified when the player
     location: {
         // Enable / disable location tracking
         isTrackingEnabled: false
+    },
+    i18n: {
+        // If enabled datetimes will be displayed in the timezone of the running user
+        overrideTimezoneOffset: false,
+        // Number between -14 & +14 to specify the timezone that datetimes should be displayed in (overrideTimezoneOffset must be enabled)
+        timezoneOffset: null
+    },
+    formatting: {
+        // Enable / disable client side formatting of numbers & datetimes
+        isEnabled: false
     }
 }
 ```
