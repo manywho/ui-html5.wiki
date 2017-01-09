@@ -1,5 +1,13 @@
 Accept input from a user, supports: text, boolean, date, password & number.
 
+## Validation & Masking
+
+When an Input is bound to a String value additional masking and validation can be implemented to support more advanced input scenarios. The `validation` attribute will accept a regular expression
+which will be used to check if the inputted value is valid. The `validationMessage` attribute can be used to display a custom message if the inputted value is considered invalid according to the
+regular expression.
+
+You can add a mask to the Input by using the `mask` attribute, more details on the supported masking formats can be found here: https://github.com/insin/inputmask-core#pattern
+
 ## Attributes
 
 ```json
@@ -8,7 +16,10 @@ Accept input from a user, supports: text, boolean, date, password & number.
   "dateTimeFormat": "MM/DD/YYYY hh:mm:ss",
   "minimum": null,
   "maximum": null,
-  "step": 1
+  "step": 1,
+  "validation": null,
+  "validationMessage": null,
+  "mask": null
 }
 ```
 
@@ -19,6 +30,9 @@ dateTimeFormat  | {format} | By default the date picker (only enabled with DateT
 minimum | Number | For number inputs, the minimum value that will be accepted
 maximum | Number | For number inputs, the maximum value that will be accepted
 step | Number | For number inputs, how much the number will increment / decrement by when the spinner arrows are clicked
+validation | String | Regular expression to test inputted value against
+validationMessage | String | Custom message to be displayed if validation regular expression fails
+mask | String | Format that inputted value must conform to
 
 ### Examples
 
