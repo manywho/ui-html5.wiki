@@ -6,6 +6,8 @@ When an Input is bound to a String value additional masking and validation can b
 which will be used to check if the inputted value is valid. The `validationMessage` attribute can be used to display a custom message if the inputted value is considered invalid according to the
 regular expression.
 
+Clientside validation will need to enabled for the `validation` & `validationMessage` attributes to take effect. More information on clientside validation can be found [here](https://github.com/manywho/ManyWho_HTML5_Players2/wiki/Client%20Side%20Validation)
+
 You can add a mask to the Input by using the `mask` attribute, more details on the supported masking formats can be found here: https://github.com/insin/inputmask-core#pattern
 
 ## Attributes
