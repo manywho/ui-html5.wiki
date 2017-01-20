@@ -119,7 +119,9 @@ The HTML5 player supports various settings that can be specified when the player
         // If enabled datetimes will be displayed in the timezone of the running user
         overrideTimezoneOffset: false,
         // Number between -14 & +14 to specify the timezone that datetimes should be displayed in (overrideTimezoneOffset must be enabled)
-        timezoneOffset: null
+        timezoneOffset: null,
+        // Culture that will be used when formatting numbers to be displayed. Clientside formatting will need to be enabled. Support cultures can be found here: http://numbrojs.com/languages.html
+        culture: null
     },
     formatting: {
         // Enable / disable client side formatting of numbers & datetimes
