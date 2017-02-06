@@ -34,7 +34,8 @@ for more information. Alternatively you can adjust the page size for a specific 
   "pagination": false,
   "paginationSize": 10,
   "onlyDisplaySearchResults": false,
-  "isExecuteRequestOnRenderDisabled": false
+  "isExecuteRequestOnRenderDisabled": false,
+  "noResults": null
 }
 ```
 
@@ -48,6 +49,7 @@ pagination | true or false | Enable pagination if the table is bound to a list o
 paginationSize | number | Set the number of items displayed on each "page" of this table. Set to zero to display all items (if supported by the Service the table is loading data from)
 onlyDisplaySearchResults | true or false | If true then initially don't display any results until the user has performed a search#
 isExecuteRequestOnRenderDisabled | true or false | If true then don't execute the object data request when the table is first displayed
+noResults | string | Custom messsage that will be displayed if no results are found
 
 ### Examples
 

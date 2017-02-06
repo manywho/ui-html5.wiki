@@ -35,7 +35,8 @@ for more information. Alternatively you can adjust the page size for a specific 
 "attributes": {
   "classes": "myclass1 myclass2",
   "pagination": false,
-  "paginationSize": 10
+  "paginationSize": 10,
+  "noResults": null
 }
 ```
 
@@ -44,6 +45,7 @@ Key | Value | Description
 classes | strings | Custom class names that will be added to the `mw-tiles` element
 pagination | true or false | Enable pagination if the table is bound to a list of items
 paginationSize | number | Set the number of items displayed on each "page" of this table. Set to zero to display all items (if supported by the Service the table is loading data from)
+noResults | string | Custom messsage that will be displayed if no results are found
 
 ### Examples
 
