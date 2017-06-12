@@ -92,8 +92,6 @@ The HTML5 player supports various settings that can be specified when the player
         // Uri of the ManyWho platform
         uri: ''
     },
-    // Which components of the UI framework to load
-    requires: ['core', 'bootstrap3'],
     // Tinymce settings
     richText: {
         url: 'https://tinymce.cachefly.net/4.1/tinymce.min.js',
