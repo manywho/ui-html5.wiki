@@ -5,6 +5,7 @@ HTML5 Player
 
 - [[Home]]
 - [[Architecture]]
+- [[Bundles]]
 - [[Localization]]
 - [[Settings]]
 - [[Embedding]]
