@@ -21,7 +21,8 @@ You can add a mask to the Input by using the `mask` attribute, more details on t
   "step": 1,
   "validation": null,
   "validationMessage": null,
-  "mask": null
+  "mask": null,
+  "autocomplete": null
 }
 ```
 
@@ -35,6 +36,7 @@ step | Number | For number inputs, how much the number will increment / decremen
 validation | String | Regular expression to test inputted value against
 validationMessage | String | Custom message to be displayed if validation regular expression fails
 mask | String | Format that inputted value must conform to
+autocomplete | String | Disable / enable autocomplete. Maps to the HTML5 autocomplete attribute
 
 ### Examples
 
