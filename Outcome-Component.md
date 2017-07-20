@@ -46,7 +46,9 @@ Remove | remove
   "size": "sm",
   "display": "iconandtext",
   "uri": "https://manywho.com",
-  "uriTypeElementPropertyId": null
+  "uriTypeElementPropertyId": null,
+  "target": "_blank",
+  "classes": null
 }
 ```
 
@@ -58,4 +60,5 @@ size | string | The bootstrap button size class suffix e.g. lg, sm, xs
 display | string | Customize the display type of the button: icon, iconandtext, iconnobackground
 uri | string | Uri the outcome should open in a new browser window / tab when clicked
 uriTypeElementPropertyId | string (guid) | Id of the property on the Type that contains the uri that should be opened in a new browser window / tab. Only supported outcomes bound to multiple items (e.g. tables)
+target | string | The target attribute on the generated anchor element. Defaults to "_blank" i.e. open in a new tab. Details [here](https://www.w3schools.com/tags/att_link_target.asp)
 classes | string | As part of our classes framework (see the Customization section), you can make the outcome buttons transparent using a value of 'btn-outline'.

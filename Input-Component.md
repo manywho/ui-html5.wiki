@@ -22,7 +22,8 @@ You can add a mask to the Input by using the `mask` attribute, more details on t
   "validation": null,
   "validationMessage": null,
   "mask": null,
-  "autocomplete": null
+  "autocomplete": null,
+  "useCurrent": true
 }
 ```
 
@@ -37,6 +38,7 @@ validation | String | Regular expression to test inputted value against
 validationMessage | String | Custom message to be displayed if validation regular expression fails
 mask | String | Format that inputted value must conform to
 autocomplete | String | Disable / enable autocomplete. Maps to the HTML5 autocomplete attribute
+useCurrent | Boolean | Specific to datetime inputs: set to true to auto select the current date & time when the datetime picker is opened
 
 ### Examples
 

@@ -35,7 +35,8 @@ for more information. Alternatively you can adjust the page size for a specific 
   "paginationSize": 10,
   "onlyDisplaySearchResults": false,
   "isExecuteRequestOnRenderDisabled": false,
-  "noResults": null
+  "noResults": null,
+  "isRowSelectionDisabled": false
 }
 ```
 
@@ -50,6 +51,7 @@ paginationSize | number | Set the number of items displayed on each "page" of th
 onlyDisplaySearchResults | true or false | If true then initially don't display any results until the user has performed a search#
 isExecuteRequestOnRenderDisabled | true or false | If true then don't execute the object data request when the table is first displayed
 noResults | string | Custom messsage that will be displayed if no results are found
+isRowSelectionDisabled | boolean | Set to true to disable selecting a row in the table by clicking on it. If this is set to true then you'll also need to set "radio" to true to allow selection
 
 ### Examples
 
