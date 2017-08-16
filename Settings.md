@@ -51,6 +51,14 @@ The HTML5 player supports various settings that can be specified when the player
     },
     // Display the history of the flow execution
     history: false,
+    i18n: {
+        // If enabled datetimes will be displayed in the timezone of the running user
+        overrideTimezoneOffset: false,
+        // Number between -14 & +14 to specify the timezone that datetimes should be displayed in (overrideTimezoneOffset must be enabled)
+        timezoneOffset: null,
+        // Culture that will be used when formatting numbers to be displayed. Clientside formatting will need to be enabled. Support cultures can be found here: http://numbrojs.com/languages.html
+        culture: null
+    },
     // Add the full-width class to the top level main container
     isFullWidth: false,
     // Messages displayed beneath the loading spinner
@@ -63,7 +71,13 @@ The HTML5 player supports various settings that can be specified when the player
         joining: 'Joining',
         sending: 'Sending',
         returnToParent: 'Return To Parent',
-        status: null
+        status: null,
+        validation: {
+            required: 'This field is required',
+            invalid: 'This valid is invalid',
+            notification: 'Page contains invalid values'
+        },
+        searchFirst: 'Perform a search to display results here'
     },
     location: {
         // Enable / disable location tracking
@@ -117,15 +131,18 @@ The HTML5 player supports various settings that can be specified when the player
     },
     validation: {
         // Enable / disable client side validation
-        isEnabled: false
+        isEnabled: false,
+        // Scroll to the first element matching the selector when a validation error is found
+        scroll: {
+            isEnabled: false,
+            selector: '.has-error'
+        },
+        // Display a notification when a validation error is found
+        notification: {
+            isEnabled: false
+        },
+        // Perform client side validation when executing an outcome. To validate on page conditions change to ['move', 'sync']. Valid values include: initialize, move, sync, join
+        when: ['move']
     },
-    i18n: {
-        // If enabled datetimes will be displayed in the timezone of the running user
-        overrideTimezoneOffset: false,
-        // Number between -14 & +14 to specify the timezone that datetimes should be displayed in (overrideTimezoneOffset must be enabled)
-        timezoneOffset: null,
-        // Culture that will be used when formatting numbers to be displayed. Clientside formatting will need to be enabled. Support cultures can be found here: http://numbrojs.com/languages.html
-        culture: null
-    }
 }
 ```
