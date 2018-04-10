@@ -59,6 +59,8 @@ The HTML5 player supports various settings that can be specified when the player
         // Culture that will be used when formatting numbers to be displayed. Clientside formatting will need to be enabled. Support cultures can be found here: http://numbrojs.com/languages.html
         culture: null
     },
+    // If set to true will scroll to the top of the page/step as you move through the flow
+    isScrollResetEnabled: true,
     // Add the full-width class to the top level main container
     isFullWidth: false,
     // Messages displayed beneath the loading spinner
