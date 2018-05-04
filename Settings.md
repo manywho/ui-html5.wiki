@@ -40,7 +40,7 @@ The HTML5 player supports various settings that can be specified when the player
     // CSS selector that will find the container to render the UI in
     containerSelector: '#manywho',
     // General error message displayed if the Engine throws a general error (like timeout)
-    errorMessage: "Whoops, something went wrong inside ManyWho - if this keeps happening, contact us at support@manywho.com",
+    errorMessage: 'An unknown error has occurred, please contact support',
     files: {
         downloadUriPropertyId: '6611067a-7c86-4696-8845-3cdc79c73289',
         downloadUriPropertyName: 'Download Uri'
