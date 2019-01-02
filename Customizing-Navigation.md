@@ -3,7 +3,7 @@ This property takes an array of React components that will be rendered after any
 navigation bar by your flow.
 
 ```javascript
-navgiation: {
+navigation: {
     isFixed: true;
     components: [
         React.DOM.li(null, React.DOM.a({ href: '#' }, 'My Custom Nav Item'))
