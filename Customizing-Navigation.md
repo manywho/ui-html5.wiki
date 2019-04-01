@@ -12,4 +12,4 @@ navigation: {
 ```
 
 The navigation bar is based on the Bootstrap 3 elements & styling. You can find more information on what elements the navigation 
-bar supports and examples of using them here: http://getbootstrap.com/components/#navbar
+bar supports and examples of using them here: https://getbootstrap.com/docs/3.3/components/#navbar
